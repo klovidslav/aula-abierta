@@ -50,7 +50,7 @@ function writeStorage(key, value) {
 }
 
 // Tareas.
-const TASK_KEY = "aula-abierta.tasks.v2";
+const TASK_KEY = "aula-abierta.tasks.v1";
 const taskForm = $("#task-form");
 const taskInput = $("#task-input");
 const taskList = $("#task-list");
@@ -126,7 +126,7 @@ presets.forEach(button => button.addEventListener("click", () => {
 renderTimer();
 
 // Apuntes.
-const NOTES_KEY = "aula-abierta.notes.v2";
+const NOTES_KEY = "aula-abierta.notes.v1";
 const noteTitle = $("#notes-title");
 const noteContent = $("#notes-content");
 const saveNoteButton = $("#save-note");
