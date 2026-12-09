@@ -2,17 +2,19 @@
 
 **Un espacio de aprendizaje gratuito y de código abierto, creado en Colombia para estudiantes de América Latina.**
 
-Aula Abierta reúne recursos educativos y un organizador sencillo de tareas en un sitio web accesible, adaptable a diferentes pantallas y fácil de utilizar.
+Aula Abierta reúne materias, enlaces a plataformas educativas, una lista de tareas y un espacio de apuntes en una página web sencilla y adaptable.
 
 ## Funciones
 
-- Enlaces seleccionados a recursos de matemáticas, ciencias, idiomas y tecnología.
-- Lista personal para agregar, completar y eliminar tareas escolares.
-- Guardado de tareas en el navegador mediante `localStorage`.
-- Diseño adaptable a computadores, tabletas y celulares.
-- HTML semántico y controles compatibles con teclado.
+- **Materias:** Matemáticas, Ciencias, Español, Inglés, Historia y Tecnología.
+- **Biblioteca:** recursos educativos con búsqueda por texto y filtro por materia.
+- **Tareas:** agrega, completa y elimina actividades escolares.
+- **Apuntes:** crea, consulta y elimina notas personales.
+- **Guardado local:** tareas y apuntes se almacenan en el navegador mediante localStorage.
+- **Diseño adaptable:** funciona en computadores, tabletas y celulares.
+- **Accesibilidad básica:** etiquetas para formularios, navegación por teclado y mensajes de estado.
 
-> Las tareas se guardan en el navegador y dispositivo donde se crean. No se sincronizan entre diferentes dispositivos.
+> Importante: las tareas y los apuntes se guardan únicamente en el navegador y dispositivo donde se crean. No existe una cuenta ni sincronización en la nube. Los recursos enlazados pertenecen a plataformas externas y sus condiciones pueden cambiar.
 
 ## Estructura del proyecto
 
@@ -29,24 +31,26 @@ aula-abierta/
 
 ## Ejecutar el proyecto
 
-No necesitas instalar dependencias ni herramientas adicionales.
+No necesitas instalar dependencias.
 
 1. Descarga o clona este repositorio.
-2. Abre el archivo `index.html` en un navegador moderno.
-3. Explora los recursos o agrega actividades a tu lista.
+2. Abre index.html en un navegador moderno.
+3. Explora las materias, busca recursos y utiliza tus herramientas de estudio.
+
+También puedes usar la extensión Live Server de Visual Studio Code para ver los cambios mientras desarrollas.
 
 ## Publicar con GitHub Pages
 
 1. Entra a **Settings** dentro del repositorio.
-2. Abre la sección **Pages**.
+2. Abre **Pages**.
 3. En **Build and deployment**, selecciona **Deploy from a branch**.
-4. Escoge la rama `main` y la carpeta `/ (root)`.
+4. Escoge la rama **main** y la carpeta **/(root)**.
 5. Guarda los cambios y espera a que GitHub publique el sitio.
 
 ## Contribuir
 
-Las contribuciones son bienvenidas. Puedes proponer recursos educativos, reportar errores, mejorar la accesibilidad o enviar cambios mediante un pull request. Siempre que sea posible, procura que los recursos sean gratuitos y útiles para estudiantes de América Latina.
+Las contribuciones son bienvenidas. Puedes proponer recursos educativos, reportar errores, mejorar la accesibilidad o enviar cambios mediante un pull request. Procura que los recursos sean gratuitos, confiables y útiles para estudiantes de América Latina.
 
 ## Licencia
 
-Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para conocer sus condiciones.
+Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo LICENSE para conocer sus condiciones.
