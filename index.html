@@ -1,145 +1,85 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Aula Abierta | Aprende sin límites</title>
-
-    <meta name="description" content="Aula Abierta es un espacio educativo gratuito para aprender, descubrir y crecer.">
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aula Abierta: recursos gratuitos, materias, apuntes y organización escolar para aprender sin límites.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Aula Abierta | Aprende sin límites</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-    <!-- ENCABEZADO -->
-    <header class="header">
-        <nav class="navbar">
-            <a href="#" class="logo">Aula<span>Abierta</span></a>
-
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#recursos">Recursos</a></li>
-                <li><a href="#organizador">Organizador</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- INICIO -->
-        <section class="hero" id="inicio">
-            <div class="hero-content">
-                <p class="eyebrow">EL CONOCIMIENTO ES PARA TODOS</p>
-
-                <h1>Aprende sin límites.<br>
-                    <span>Construye tu futuro.</span>
-                </h1>
-
-                <p>
-                    Un espacio creado para estudiantes que quieren aprender,
-                    explorar nuevas ideas y desarrollar todo su potencial.
-                </p>
-
-                <a href="#recursos" class="btn">Comenzar a aprender</a>
-            </div>
-        </section>
-
-        <!-- RECURSOS -->
-        <section class="section" id="recursos">
-            <div class="section-heading">
-                <p class="eyebrow">EXPLORA Y DESCUBRE</p>
-                <h2>Recursos para aprender</h2>
-                <p>Encuentra materiales que te ayuden a avanzar en tus estudios.</p>
-            </div>
-
-            <div class="resource-grid">
-
-                <article class="resource-card">
-                    <h3>Matemáticas</h3>
-                    <p>Desarrolla tu pensamiento lógico y resuelve nuevos desafíos.</p>
-                    <a href="https://es.khanacademy.org/math" target="_blank" rel="noopener noreferrer">
-                        Explorar recursos →
-                    </a>
-                </article>
-
-                <article class="resource-card">
-                    <h3>Ciencias</h3>
-                    <p>Descubre cómo funciona el mundo que nos rodea.</p>
-                    <a href="https://es.khanacademy.org/science" target="_blank" rel="noopener noreferrer">
-                        Explorar recursos →
-                    </a>
-                </article>
-
-                <article class="resource-card">
-                    <h3>Idiomas</h3>
-                    <p>Aprende nuevos idiomas y amplía tus oportunidades.</p>
-                    <a href="https://www.duolingo.com/" target="_blank" rel="noopener noreferrer">
-                        Explorar recursos →
-                    </a>
-                </article>
-
-                <article class="resource-card">
-                    <h3>Tecnología</h3>
-                    <p>Conoce el mundo de la programación y la innovación.</p>
-                    <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">
-                        Explorar recursos →
-                    </a>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- ORGANIZADOR -->
-        <section class="section organizer" id="organizador">
-            <div class="section-heading">
-                <p class="eyebrow">ORGANIZA TU APRENDIZAJE</p>
-                <h2>Mi lista de tareas</h2>
-                <p>Agrega tus actividades y lleva un seguimiento de tus pendientes.</p>
-            </div>
-
-            <div class="task-container">
-                <form id="task-form">
-                    <input
-                        type="text"
-                        id="task-input"
-                        placeholder="Escribe una tarea..."
-                        autocomplete="off"
-                        required
-                    >
-
-                    <button type="submit" class="btn">Agregar</button>
-                </form>
-
-                <ul id="task-list"></ul>
-            </div>
-        </section>
-
-        <!-- NOSOTROS -->
-        <section class="section about" id="nosotros">
-            <div class="section-heading">
-                <p class="eyebrow">NUESTRA MISIÓN</p>
-                <h2>La educación abre caminos</h2>
-                <p>
-                    Aula Abierta nace con una idea sencilla:
-                    hacer que el aprendizaje sea más accesible,
-                    práctico y cercano para los estudiantes.
-                </p>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- PIE DE PÁGINA -->
-    <footer class="footer">
-        <p>© 2026 Aula Abierta. Un proyecto educativo abierto.</p>
-        <p>Creado para aprender, compartir y crecer.</p>
-    </footer>
-
-    <script src="js/app.js"></script>
-
+  <header class="header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#inicio" class="logo">Aula<span>Abierta</span></a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li><li><a href="#materias">Materias</a></li>
+        <li><a href="#recursos">Biblioteca</a></li><li><a href="#organizador">Tareas</a></li>
+        <li><a href="#apuntes">Mis apuntes</a></li><li><a href="#nosotros">Proyecto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">EL CONOCIMIENTO ES PARA TODOS</p>
+        <h1>Aprende sin límites.<br><span>Construye tu futuro.</span></h1>
+        <p>Un espacio gratuito para explorar materias, encontrar recursos útiles y organizar tu aprendizaje a tu manera.</p>
+        <div class="hero-actions"><a href="#materias" class="btn">Explorar materias</a><a href="#organizador" class="btn btn-secondary">Organizar mi estudio</a></div>
+        <div class="hero-note"><span class="status-dot"></span> Recursos abiertos · Herramientas gratuitas · A tu ritmo</div>
+      </div>
+    </section>
+    <section class="section" id="materias">
+      <div class="section-heading"><p class="eyebrow">TU RUTA DE APRENDIZAJE</p><h2>Explora por materias</h2><p>Elige un área para encontrar recursos relacionados.</p></div>
+      <div class="subject-grid">
+        <button class="subject-card" type="button" data-subject="Matemáticas"><span class="subject-icon">∑</span><strong>Matemáticas</strong><small>Números, álgebra y lógica</small></button>
+        <button class="subject-card" type="button" data-subject="Ciencias"><span class="subject-icon">⚛</span><strong>Ciencias</strong><small>Biología, física y química</small></button>
+        <button class="subject-card" type="button" data-subject="Español"><span class="subject-icon">Aa</span><strong>Español</strong><small>Lectura y comunicación</small></button>
+        <button class="subject-card" type="button" data-subject="Inglés"><span class="subject-icon">文</span><strong>Inglés</strong><small>Vocabulario y práctica</small></button>
+        <button class="subject-card" type="button" data-subject="Historia"><span class="subject-icon">◷</span><strong>Historia</strong><small>Sociedad y pasado</small></button>
+        <button class="subject-card" type="button" data-subject="Tecnología"><span class="subject-icon">⌘</span><strong>Tecnología</strong><small>Programación e innovación</small></button>
+      </div>
+    </section>
+    <section class="section library-section" id="recursos">
+      <div class="section-heading"><p class="eyebrow">BIBLIOTECA ABIERTA</p><h2>Recursos para aprender</h2><p>Busca materiales y plataformas educativas. Los enlaces abren sitios externos.</p></div>
+      <div class="library-tools">
+        <label class="sr-only" for="resource-search">Buscar recursos</label>
+        <input id="resource-search" type="search" placeholder="Buscar por nombre o tema..." autocomplete="off">
+        <label class="sr-only" for="subject-filter">Filtrar por materia</label>
+        <select id="subject-filter"><option value="Todas">Todas las materias</option><option>Matemáticas</option><option>Ciencias</option><option>Español</option><option>Inglés</option><option>Historia</option><option>Tecnología</option></select>
+      </div>
+      <p class="results-count" id="results-count" aria-live="polite"></p>
+      <div class="resource-grid" id="resource-grid">
+        <article class="resource-card" data-category="Matemáticas" data-search="khan academy matematicas algebra aritmetica ejercicios"><span class="card-tag">Matemáticas</span><h3>Khan Academy</h3><p>Lecciones y ejercicios para practicar matemáticas desde diferentes niveles.</p><a href="https://es.khanacademy.org/math" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a></article>
+        <article class="resource-card" data-category="Ciencias" data-search="phet simulaciones ciencias fisica quimica biologia"><span class="card-tag">Ciencias</span><h3>PhET Interactive Simulations</h3><p>Explora conceptos científicos mediante simulaciones interactivas.</p><a href="https://phet.colorado.edu/es/" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a></article>
+        <article class="resource-card" data-category="Ciencias" data-search="colombia aprende ciencias recursos educativos colombia"><span class="card-tag">Ciencias</span><h3>Colombia Aprende</h3><p>Portal educativo colombiano con contenidos y recursos para estudiantes.</p><a href="https://www.colombiaaprende.edu.co/" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a></article>
+        <article class="resource-card" data-category="Español" data-search="biblioteca digital leer libros literatura español"><span class="card-tag">Español</span><h3>Biblioteca Virtual Miguel de Cervantes</h3><p>Obras, autores y materiales de literatura en español.</p><a href="https://www.cervantesvirtual.com/" target="_blank" rel="noopener noreferrer">Visitar biblioteca ↗</a></article>
+        <article class="resource-card" data-category="Inglés" data-search="british council learn english grammar listening vocabulary"><span class="card-tag">Inglés</span><h3>LearnEnglish</h3><p>Actividades gratuitas para practicar gramática, escucha y vocabulario.</p><a href="https://learnenglish.britishcouncil.org/" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a></article>
+        <article class="resource-card" data-category="Historia" data-search="biblioteca nacional colombia historia documentos patrimonio"><span class="card-tag">Historia</span><h3>Biblioteca Nacional de Colombia</h3><p>Consulta colecciones, documentos y contenidos sobre la historia del país.</p><a href="https://www.bibliotecanacional.gov.co/" target="_blank" rel="noopener noreferrer">Visitar biblioteca ↗</a></article>
+        <article class="resource-card" data-category="Tecnología" data-search="freecodecamp programacion desarrollo web tecnologia"><span class="card-tag">Tecnología</span><h3> freeCodeCamp</h3><p>Aprende programación y desarrollo web con lecciones prácticas.</p><a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">Visitar plataforma ↗</a></article>
+        <article class="resource-card" data-category="Matemáticas" data-search="desmos calculadora graficadora funciones algebra"><span class="card-tag">Matemáticas</span><h3>Desmos</h3><p>Representa funciones y experimenta visualmente con matemáticas.</p><a href="https://www.desmos.com/?lang=es" target="_blank" rel="noopener noreferrer">Visitar herramienta ↗</a></article>
+      </div>
+      <p class="empty-state" id="no-results" hidden>No encontramos recursos con esa búsqueda. Prueba con otra palabra o materia.</p>
+    </section>
+    <section class="section organizer" id="organizador">
+      <div class="section-heading"><p class="eyebrow">ORGANIZA TU APRENDIZAJE</p><h2>Mi lista de tareas</h2><p>Anota tus actividades y marca las que ya terminaste. Tus cambios se guardan en este navegador.</p></div>
+      <div class="task-container">
+        <form id="task-form"><label class="sr-only" for="task-input">Nueva tarea</label><input type="text" id="task-input" placeholder="Ej. Estudiar para el examen de ciencias..." autocomplete="off" maxlength="160" required><button type="submit" class="btn">Agregar tarea</button></form>
+        <div class="task-summary" id="task-summary" aria-live="polite"></div><ul id="task-list"></ul>
+      </div>
+    </section>
+    <section class="section notes-section" id="apuntes">
+      <div class="section-heading"><p class="eyebrow">TU ESPACIO PERSONAL</p><h2>Mis apuntes</h2><p>Guarda ideas, resúmenes o recordatorios para volver a ellos cuando quieras.</p></div>
+      <div class="notes-container">
+        <label for="notes-title">Título del apunte</label><input id="notes-title" type="text" maxlength="80" placeholder="Ej. Resumen de la Revolución Industrial">
+        <label for="notes-content">Contenido</label><textarea id="notes-content" rows="7" maxlength="10000" placeholder="Escribe aquí tus apuntes..."></textarea>
+        <div class="notes-actions"><button class="btn" id="save-note" type="button">Guardar apunte</button><span id="notes-status" role="status" aria-live="polite">Los apuntes quedan guardados en este dispositivo.</span></div>
+        <div class="saved-notes"><h3>Apuntes guardados</h3><ul id="notes-list"></ul></div>
+      </div>
+    </section>
+    <section class="section about" id="nosotros"><div class="section-heading"><p class="eyebrow">NUESTRA MISIÓN</p><h2>La educación abre caminos</h2><p>Aula Abierta es un proyecto educativo abierto que busca acercar recursos útiles y herramientas sencillas a estudiantes de Colombia y América Latina. Es una iniciativa independiente; los sitios enlazados pertenecen a sus respectivos autores.</p></div></section>
+  </main>
+  <footer class="footer"><p>© 2026 Aula Abierta. Un proyecto educativo abierto.</p><p>Hecho para aprender, compartir y crecer.</p><a href="https://github.com/klovidslav/aula-abierta" target="_blank" rel="noopener noreferrer">Ver el proyecto en GitHub ↗</a></footer>
+  <script src="js/app.js"></script>
 </body>
 </html>
