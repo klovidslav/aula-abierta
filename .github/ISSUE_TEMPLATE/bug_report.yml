@@ -1,0 +1,25 @@
+name: Reportar un error
+description: Cuéntanos qué no funciona para poder mejorarlo.
+title: "[Error]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Gracias por ayudar a mejorar Aula Abierta. No incluyas datos personales.
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué ocurrió?
+      description: Describe el error y qué esperabas que pasara.
+      placeholder: Al pulsar...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navegador y dispositivo (opcional)
+      placeholder: Chrome en Windows 11
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo (opcional)
