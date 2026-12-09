@@ -1,56 +1,68 @@
 # Aula Abierta
 
-**Un espacio de aprendizaje gratuito y de código abierto, creado en Colombia para estudiantes de América Latina.**
+**Un espacio gratuito para aprender, organizar el estudio y compartir recursos. Creado en Colombia para estudiantes de América Latina.**
 
-Aula Abierta reúne materias, enlaces a plataformas educativas, una lista de tareas y un espacio de apuntes en una página web sencilla y adaptable.
+🌐 **Sitio:** https://klovidslav.github.io/aula-abierta/  
+💻 **Código:** https://github.com/klovidslav/aula-abierta
 
-## Funciones
+Aula Abierta reúne recursos educativos de acceso abierto y herramientas sencillas para que cada estudiante pueda avanzar a su propio ritmo.
 
-- **Materias:** Matemáticas, Ciencias, Español, Inglés, Historia y Tecnología.
-- **Biblioteca:** recursos educativos con búsqueda por texto y filtro por materia.
-- **Tareas:** agrega, completa y elimina actividades escolares.
-- **Apuntes:** crea, consulta y elimina notas personales.
-- **Guardado local:** tareas y apuntes se almacenan en el navegador mediante localStorage.
-- **Diseño adaptable:** funciona en computadores, tabletas y celulares.
-- **Accesibilidad básica:** etiquetas para formularios, navegación por teclado y mensajes de estado.
+## Qué puedes hacer
 
-> Importante: las tareas y los apuntes se guardan únicamente en el navegador y dispositivo donde se crean. No existe una cuenta ni sincronización en la nube. Los recursos enlazados pertenecen a plataformas externas y sus condiciones pueden cambiar.
+- **Explorar materias:** Matemáticas, Ciencias, Español, Inglés, Historia y Tecnología.
+- **Buscar recursos:** filtra plataformas por materia o palabra clave.
+- **Organizar tareas:** agrega actividades, márcalas como completadas y limpia las terminadas.
+- **Concentrarte:** temporizador con sesiones de 15, 25 y 45 minutos.
+- **Guardar apuntes:** crea, abre y elimina notas desde el mismo navegador.
+- **Compartir el proyecto:** utiliza el botón de compartir para invitar a otras personas.
+- **Colaborar:** sugiere recursos, reporta errores o propone nuevas funciones en GitHub.
 
-## Estructura del proyecto
+## Privacidad y límites
 
-```
-aula-abierta/
-├── index.html
-├── README.md
-├── LICENSE
-├── css/
-│   └── style.css
-└── js/
-    └── app.js
-```
+No se necesita crear una cuenta. Las tareas y notas se guardan en el almacenamiento local del navegador y no se envían a un servidor. Por eso no se sincronizan entre dispositivos y pueden perderse si se borran los datos del navegador. El temporizador funciona en la página abierta.
 
-## Ejecutar el proyecto
+Aula Abierta no administra las plataformas externas enlazadas ni garantiza su disponibilidad, gratuidad permanente o contenido. Revisa sus condiciones antes de utilizarlas.
 
-No necesitas instalar dependencias.
+## Ejecutar localmente
 
-1. Descarga o clona este repositorio.
-2. Abre index.html en un navegador moderno.
-3. Explora las materias, busca recursos y utiliza tus herramientas de estudio.
+No se requieren dependencias ni compilación.
 
-También puedes usar la extensión Live Server de Visual Studio Code para ver los cambios mientras desarrollas.
+1. Clona o descarga este repositorio.
+2. Abre `index.html` en un navegador moderno.
+3. También puedes usar Live Server en Visual Studio Code.
 
 ## Publicar con GitHub Pages
 
-1. Entra a **Settings** dentro del repositorio.
-2. Abre **Pages**.
-3. En **Build and deployment**, selecciona **Deploy from a branch**.
-4. Escoge la rama **main** y la carpeta **/(root)**.
-5. Guarda los cambios y espera a que GitHub publique el sitio.
+1. Abre **Settings → Pages** en el repositorio.
+2. En **Build and deployment**, selecciona **Deploy from a branch**.
+3. Elige la rama `main` y la carpeta `/(root)`.
+4. Guarda y espera a que GitHub Pages publique el sitio.
 
-## Contribuir
+## Estructura
 
-Las contribuciones son bienvenidas. Puedes proponer recursos educativos, reportar errores, mejorar la accesibilidad o enviar cambios mediante un pull request. Procura que los recursos sean gratuitos, confiables y útiles para estudiantes de América Latina.
+```
+aula-abierta/
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── bug_report.yml
+│       └── idea.yml
+├── assets/
+│   └── favicon.svg
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js
+├── index.html
+├── site.webmanifest
+├── CONTRIBUTING.md
+├── README.md
+└── LICENSE
+```
+
+## Cómo contribuir
+
+Consulta [CONTRIBUTING.md](CONTRIBUTING.md). Puedes comenzar con una sugerencia pequeña: un recurso educativo gratuito, una mejora de accesibilidad o una corrección.
 
 ## Licencia
 
-Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo LICENSE para conocer sus condiciones.
+Este proyecto se distribuye bajo la licencia MIT. Consulta [LICENSE](LICENSE).
