@@ -1,281 +1,145 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Aula Abierta is an open-source educational platform built in Colombia for students across Latin America.">
-<title>Aula Abierta | Learn Without Limits</title>
-<style>
-:root {
-  --bg: #f5f7fb;
-  --surface: #ffffff;
-  --text: #17243a;
-  --muted: #718096;
-  --primary: #3458db;
-  --border: #e5eaf2;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Inter, Arial, sans-serif;
-  background: var(--bg);
-  color: var(--text);
-}
-header {
-  background: #14213d;
-  color: white;
-  padding: 22px 7%;
-}
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-}
-.logo { font-size: 21px; font-weight: 800; }
-.logo span { color: #83a5ff; }
-nav a {
-  color: #dce6ff;
-  text-decoration: none;
-  font-size: 13px;
-  margin-left: 14px;
-}
-.hero {
-  background: #14213d;
-  color: white;
-  padding: 65px 7% 85px;
-}
-.hero small { color: #a9c0ff; }
-.hero h1 {
-  font-size: clamp(35px, 7vw, 58px);
-  max-width: 650px;
-  margin: 15px 0;
-  line-height: 1.1;
-}
-.hero p {
-  color: #d2dcf0;
-  max-width: 570px;
-  line-height: 1.7;
-}
-main {
-  max-width: 1050px;
-  margin: -30px auto 0;
-  padding: 0 18px 55px;
-}
-.panel {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 17px;
-  padding: 23px;
-  margin-bottom: 20px;
-  box-shadow: 0 5px 20px #17243a08;
-}
-h2 { margin-top: 0; font-size: 21px; }
-.muted { color: var(--muted); font-size: 14px; }
-input, button {
-  font: inherit;
-  border-radius: 9px;
-  padding: 12px;
-}
-input {
-  border: 1px solid var(--border);
-  width: 100%;
-  min-width: 0;
-  background: white;
-}
-button {
-  border: 0;
-  background: var(--primary);
-  color: white;
-  font-weight: 700;
-  cursor: pointer;
-}
-button:hover { opacity: .9; }
-.task-form {
-  display: flex;
-  gap: 9px;
-  margin-top: 17px;
-}
-.task-form input { flex: 1; }
-#tasks { padding: 0; list-style: none; }
-#tasks li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 13px 0;
-  border-bottom: 1px solid var(--border);
-}
-#tasks li span { flex: 1; overflow-wrap: anywhere; }
-#tasks li.done span {
-  text-decoration: line-through;
-  color: var(--muted);
-}
-.delete {
-  background: #fff0f0;
-  color: #bd4040;
-  padding: 8px 10px;
-}
-.resources {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
-  gap: 13px;
-}
-.resource {
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 17px;
-}
-.resource strong { display: block; margin-bottom: 7px; }
-footer {
-  text-align: center;
-  padding: 28px 15px;
-  color: var(--muted);
-  font-size: 13px;
-}
-@media(max-width:520px) {
-  nav a { margin-left: 5px; font-size: 11px; }
-  .task-form { flex-direction: column; }
-  .hero { padding-top: 48px; }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aula Abierta | Aprende sin límites</title>
+
+    <meta name="description" content="Aula Abierta es un espacio educativo gratuito para aprender, descubrir y crecer.">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<header>
-  <nav>
-    <div class="logo">Aula <span>Abierta.</span></div>
-    <div>
-      <a href="#tasks-section">Tasks</a>
-      <a href="#resources">Resources</a>
-    </div>
-  </nav>
-</header>
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Aula<span>Abierta</span></a>
 
-<section class="hero">
-  <small>MADE IN COLOMBIA 🇨🇴 · OPEN SOURCE</small>
-  <h1>Learn without limits.</h1>
-  <p>
-    A free educational space designed to help students
-    organize their work, discover learning resources,
-    and create better opportunities across Latin America.
-  </p>
-</section>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+                <li><a href="#organizador">Organizador</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<main>
-  <section class="panel" id="tasks-section">
-    <h2>Your task organizer</h2>
-    <p class="muted">Keep your school assignments organized.</p>
-    <form class="task-form" id="taskForm">
-      <input id="taskInput" type="text"
-        placeholder="Write a new assignment..." required>
-      <button type="submit">Add task</button>
-    </form>
-    <ul id="tasks"></ul>
-    <p class="muted" id="taskCount">0 tasks</p>
-  </section>
+    <main>
 
-  <section class="panel" id="resources">
-    <h2>Learning resources</h2>
-    <p class="muted">Explore different areas of knowledge.</p>
-    <div class="resources">
-      <div class="resource">
-        <strong>📐 Mathematics</strong>
-        <p class="muted">Practice logical thinking and problem solving.</p>
-      </div>
-      <div class="resource">
-        <strong>🔬 Science</strong>
-        <p class="muted">Explore the world through science.</p>
-      </div>
-      <div class="resource">
-        <strong>🌎 Languages</strong>
-        <p class="muted">Improve communication and language skills.</p>
-      </div>
-      <div class="resource">
-        <strong>💻 Technology</strong>
-        <p class="muted">Discover programming and digital skills.</p>
-      </div>
-    </div>
-  </section>
+        <!-- INICIO -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="eyebrow">EL CONOCIMIENTO ES PARA TODOS</p>
 
-  <section class="panel">
-    <h2>Our mission</h2>
-    <p class="muted">
-      Aula Abierta is an open-source initiative originating
-      in Colombia. We want to make useful educational
-      technology more accessible to students throughout
-      Latin America.
-    </p>
-    <p class="muted">
-      Built with the community, for the community.
-    </p>
-  </section>
-</main>
+                <h1>Aprende sin límites.<br>
+                    <span>Construye tu futuro.</span>
+                </h1>
 
-<footer>
-  Aula Abierta · An open-source project from Colombia 🇨🇴
-</footer>
+                <p>
+                    Un espacio creado para estudiantes que quieren aprender,
+                    explorar nuevas ideas y desarrollar todo su potencial.
+                </p>
 
-<script>
-const form = document.getElementById("taskForm");
-const input = document.getElementById("taskInput");
-const list = document.getElementById("tasks");
-const count = document.getElementById("taskCount");
+                <a href="#recursos" class="btn">Comenzar a aprender</a>
+            </div>
+        </section>
 
-let tasks = JSON.parse(localStorage.getItem("aulaTasks") || "[]");
+        <!-- RECURSOS -->
+        <section class="section" id="recursos">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORA Y DESCUBRE</p>
+                <h2>Recursos para aprender</h2>
+                <p>Encuentra materiales que te ayuden a avanzar en tus estudios.</p>
+            </div>
 
-function saveTasks() {
-  localStorage.setItem("aulaTasks", JSON.stringify(tasks));
-  renderTasks();
-}
+            <div class="resource-grid">
 
-function renderTasks() {
-  list.innerHTML = "";
+                <article class="resource-card">
+                    <h3>Matemáticas</h3>
+                    <p>Desarrolla tu pensamiento lógico y resuelve nuevos desafíos.</p>
+                    <a href="https://es.khanacademy.org/math" target="_blank" rel="noopener noreferrer">
+                        Explorar recursos →
+                    </a>
+                </article>
 
-  tasks.forEach((task, index) => {
-    const li = document.createElement("li");
-    if (task.done) li.classList.add("done");
+                <article class="resource-card">
+                    <h3>Ciencias</h3>
+                    <p>Descubre cómo funciona el mundo que nos rodea.</p>
+                    <a href="https://es.khanacademy.org/science" target="_blank" rel="noopener noreferrer">
+                        Explorar recursos →
+                    </a>
+                </article>
 
-    const check = document.createElement("input");
-    check.type = "checkbox";
-    check.checked = task.done;
-    check.style.width = "auto";
-    check.addEventListener("change", () => {
-      tasks[index].done = check.checked;
-      saveTasks();
-    });
+                <article class="resource-card">
+                    <h3>Idiomas</h3>
+                    <p>Aprende nuevos idiomas y amplía tus oportunidades.</p>
+                    <a href="https://www.duolingo.com/" target="_blank" rel="noopener noreferrer">
+                        Explorar recursos →
+                    </a>
+                </article>
 
-    const span = document.createElement("span");
-    span.textContent = task.text;
+                <article class="resource-card">
+                    <h3>Tecnología</h3>
+                    <p>Conoce el mundo de la programación y la innovación.</p>
+                    <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer">
+                        Explorar recursos →
+                    </a>
+                </article>
 
-    const remove = document.createElement("button");
-    remove.textContent = "Delete";
-    remove.className = "delete";
-    remove.type = "button";
-    remove.addEventListener("click", () => {
-      tasks.splice(index, 1);
-      saveTasks();
-    });
+            </div>
+        </section>
 
-    li.append(check, span, remove);
-    list.appendChild(li);
-  });
+        <!-- ORGANIZADOR -->
+        <section class="section organizer" id="organizador">
+            <div class="section-heading">
+                <p class="eyebrow">ORGANIZA TU APRENDIZAJE</p>
+                <h2>Mi lista de tareas</h2>
+                <p>Agrega tus actividades y lleva un seguimiento de tus pendientes.</p>
+            </div>
 
-  count.textContent = tasks.length +
-    (tasks.length === 1 ? " task" : " tasks");
-}
+            <div class="task-container">
+                <form id="task-form">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="Escribe una tarea..."
+                        autocomplete="off"
+                        required
+                    >
 
-form.addEventListener("submit", event => {
-  event.preventDefault();
-  const text = input.value.trim();
-  if (!text) return;
+                    <button type="submit" class="btn">Agregar</button>
+                </form>
 
-  tasks.push({ text, done: false });
-  input.value = "";
-  saveTasks();
-});
+                <ul id="task-list"></ul>
+            </div>
+        </section>
 
-renderTasks();
-</script>
+        <!-- NOSOTROS -->
+        <section class="section about" id="nosotros">
+            <div class="section-heading">
+                <p class="eyebrow">NUESTRA MISIÓN</p>
+                <h2>La educación abre caminos</h2>
+                <p>
+                    Aula Abierta nace con una idea sencilla:
+                    hacer que el aprendizaje sea más accesible,
+                    práctico y cercano para los estudiantes.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <p>© 2026 Aula Abierta. Un proyecto educativo abierto.</p>
+        <p>Creado para aprender, compartir y crecer.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
 </body>
 </html>
